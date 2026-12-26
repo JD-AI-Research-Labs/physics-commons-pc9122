@@ -1,11 +1,15 @@
-# PC-9122 · The leading constant for four alternating FK–Ising arms
+# PC-9122 · Sharp asymptotics for four alternating FK–Ising arms
 
 **Proposed proof for expert review.** On the square lattice take the infinite-volume critical random-cluster law with $q=2$ and $p=\sqrt2/(1+\sqrt2)$. Write $\pi_4(r,R)$ for alternating four arms, two primal open and two dual open in cyclic order, between the square cuts at $r$ and $R$. For each **fixed** feasible inner square with a fixed lattice terminal convention we obtain
 $$
-          \pi_4(r,R)=C(r)\,R^{-35/24}(1+o(1)),
+          \pi_4(r,R)=C(r)\,R^{-35/24}(1+O_r(R^{-\eta})),
              \qquad 0<C(r)<\infty .
 $$
-The constant can depend on the exact inner test. The proof also covers the four arms from an edge and its dual. A finite admissible seed means that the required arms can reach separated locations in the correct order at some fixed larger scale and continue in separated corridors. No numerical value of $C(r)$, power bound on the final relative error, joint limit with growing $r$, or claim for other arm sequences is made.
+Here $\eta>0$. The constant can depend on the precise start. With ordinary concentric squares we also obtain
+$$
+      C(r)=C_*r^{35/24}(1+O(r^{-\eta})),\qquad 0<C_*<\infty,
+$$
+and the relative error in the first formula can be taken to be $O((r/R)^\eta)$ uniformly. Thus both large inner scale and large scale ratio are allowed. The fixed-start result also covers four arms from an edge and its dual. A finite admissible seed means that the required arms can reach separated locations in the correct order at some fixed larger scale and continue in separated corridors. No numerical value of the constants or claim for other arm sequences is made.
 
 This answers the main fixed-inner-scale question in [Physics Commons PC-9122](https://openrsi.foundation/openrsi-physics/commons/p/PC-009122/). A logarithmic exponent alone allows a slowly varying factor. The issue here is why that factor has a nonzero finite limit.
 
@@ -20,7 +24,16 @@ Start with [the limit argument](limit.md), especially (L1)–(L5). Its auxiliary
 
 ## Additional quantitative result for prescribed sides
 
-In a finite domain with four marked sides we obtain an **absolute power error** $O(R^{-35/24-\eta})$ for some $\eta>0$, where $R$ is the conformal radius. This is a relative power estimate when the four angular gaps are bounded below. See [the quotient comparison](rate.md), [local estimates](local.md) and [agreement of four explored strands](traces.md). This covers both wiring types and fixed inner tests. For the unmarked infinite-volume square event at the start of this file the relative error remains $o(1)$.
+In a finite domain with four marked sides we obtain an **absolute power error** $O(R^{-35/24-\eta})$ for some $\eta>0$, where $R$ is the conformal radius. This is a relative power estimate when the four angular gaps are bounded below. See [the quotient comparison](rate.md), [local estimates](local.md) and [agreement of four explored strands](traces.md). This covers both wiring types and fixed inner tests.
+
+## Obtaining the error in the full plane
+
+[The unmarked proof](unmarked.md) compares $R$ and $2R$ with a common initial sample. It uses four ingredients.
+
+1. [Preparation](outer.md) reveals a small obstacle around the central edge. Reaching the starting scale requires four arms. The remaining geometric test takes place in its exterior.
+2. [Exterior spinors](exterior.md) give the same one-step estimates with the protected point at infinity. [Coupling in radial time](radial.md) compares two lattice explorations by embedding the centered increments in Brownian motion. It allows the reference mesh to be arbitrarily fine.
+3. [Comparison of visits](targets.md) follows points protected by an inner margin. An estimate on three arms in a half-plane removes the margin for the outer square. A second comparison through double flowers transfers the continuum round-target coefficient to an inverted square.
+4. Subtract the leading terms on doubling and sum the resulting error, using the qualitative limit already proved. [Two growing scales](scales.md) gives the uniform versions, including [a comparison for square targets inside a disk](inward.md).
 
 ## Scope of verification
 

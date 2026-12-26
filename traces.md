@@ -33,7 +33,7 @@ $$
 $$
 require exactly four medial traversals. Require also that no two strands visit the twenty-unit neighborhood of the same primal site on the rim of $Q_t$. In particular the four first target visits are separated by at least ten units.
 
-We justify the power cost of the excluded events uniformly in the initial marked shape. Write $\pi(r,R)$ for the full-plane alternating four-arm probability, and $\pi(R)$ with a fixed microscopic inner scale. Use [the arm comparisons](ratio.md), [DMT, Propositions 6.3, 6.6, 6.9 and Corollary 6.7](https://arxiv.org/pdf/2007.14707#page=26) and the $q=2$ four-arm exponent. In particular
+We justify the power cost of the excluded events uniformly in the initial marked shape. Write $\pi(r,R)$ for the full-plane alternating four-arm probability, and $\pi(R)$ with a fixed microscopic inner scale. Use [the arm comparisons](ratio.md), [DMT, Propositions 6.3, 6.6, 6.8, 6.9 and Corollary 6.7](https://arxiv.org/pdf/2007.14707#page=26) and the $q=2$ four-arm exponent. In particular
 $$
     \pi(r,R)\ge c_0(r/R)^{2-\eta},\qquad
     \pi_5(r,R)\le C(r/R)^2,\qquad
