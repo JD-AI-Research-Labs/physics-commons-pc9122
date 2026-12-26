@@ -18,6 +18,10 @@ Start with [the limit argument](limit.md), especially (L1)–(L5). Its auxiliary
 3. [The bond exploration](peel.md) preserves the geometric crossing test and a discrete martingale. [The short step](step.md) transfers the latter to an approximate martingale for the continuum two-curve Green function. The transfer takes place before marks approach collision. It allows one uncertain global sign per domain.
 4. Iterate toward a smaller scale, alternately growing from opposite marks. Reaching a stage requires **four actual arms**. Weighting the local errors by this survival probability makes them summable with room to spare. A qualitative comparison suffices at the terminal scale. The resulting comparison of any two sufficiently separated large scales gives the Cauchy criterion for the amplitude. Finally [§4 of the limit argument](limit.md#4-returning-to-the-unmarked-square) removes the marked outer geometry.
 
+## Additional quantitative result for prescribed sides
+
+In a finite domain with four marked sides we obtain an **absolute power error** $O(R^{-35/24-\eta})$ for some $\eta>0$, where $R$ is the conformal radius. This is a relative power estimate when the four angular gaps are bounded below. See [the quotient comparison](rate.md), [local estimates](local.md) and [agreement of four explored strands](traces.md). This covers both wiring types and fixed inner tests. For the unmarked infinite-volume square event at the start of this file the relative error remains $o(1)$.
+
 ## Scope of verification
 
 This is an analytic argument. There is no simulation input or executable checker. The [research log](log.md) records the source comparison and checks. The main external inputs are the [FK crossing and arm estimates](https://arxiv.org/abs/2007.14707), [flower domains](https://arxiv.org/abs/2011.15090), [arm exposition](https://arxiv.org/abs/2611.26458), [free-boundary spinors](https://arxiv.org/abs/1404.0239), [multiple FK–Ising SLE](https://arxiv.org/abs/2003.08735), the [two-curve Green function](https://arxiv.org/abs/1806.09663) and [FK loop convergence](https://arxiv.org/abs/1609.08527). Detailed citations appear at the uses.
